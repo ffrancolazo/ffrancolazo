@@ -11,5 +11,5 @@ Empecé a programar a los 12 años y la vida me fue llevando a otras cosas. Ahor
 
 </details>
 
-Actualmente estoy programando en Java con la API de Paper de manera autodidacta por interés y gusto propio. Podes chequear mi proyecto y su documentación [aquí](https://github.com/ffrancolazo/thetowersproject).<br>
+Actualmente estoy programando en Java con la API de Paper de manera autodidacta por interés y gusto propio. Podes chequear su documentación [aquí](https://github.com/ffrancolazo/thetowersproject).<br>
 Por otro lado, estoy desarrollando una aplicación full-stack de autoservicio tótem con JavaScript, HTML, CSS, EJS, Node.js y Express, tambien podes chequearla [aquí](https://github.com/nabuel/TP-Integrador-Programacion-III).
