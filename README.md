@@ -1,4 +1,4 @@
-[Email](lazofrancom@gmail.com) **|** Website *(próximamente)*
+[Email](lazofrancom@gmail.com) **|** [Website](https://ffrancolazo.github.io/)
 
 ## Cómo programo
 <br>
