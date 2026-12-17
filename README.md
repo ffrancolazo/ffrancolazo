@@ -3,11 +3,9 @@
 ## Cómo programo
 <br>
 <details><summary><ins>Acerca de mi</ins></summary>
-Apasionado por las computadoras y los juegos. 
-
 Soy estudiante de Programación e Inglés, en UTN & Lenguas Vivas.<br>
-Aspiro a mejorar mis conocimientos y mi perfil profesional.<br>
-Empecé a programar a los 12 años y la vida me fue llevando a otras cosas. Ahora programo desde que retome, en 2025.
+Tengo 26 años. Mi objetivo es mejorar mis conocimientos y mi perfil profesional/personal.<br>
+Mi primera interacción con el mundo de la programación fue a los 12 años aproximadamente. Hace 2 años decidí capacitarme.
 
 </details>
 
