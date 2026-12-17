@@ -3,9 +3,8 @@
 ## Cómo programo
 <br>
 <details><summary><ins>Acerca de mi</ins></summary>
-Soy estudiante de Programación e Inglés, en UTN & Lenguas Vivas.<br>
-Tengo 26 años. Mi objetivo es mejorar mis conocimientos y mi perfil profesional/personal.<br>
-Mi primera interacción con el mundo de la programación fue a los 12 años aproximadamente. Hace 2 años decidí capacitarme.
+¡Hola!, mi nombre es Franco. Soy estudiante de Programación e Inglés, en UTN y Lenguas Vivas.<br>
+Mi primer acercamiento a la programación fue alrededor de los 12 años, y hace dos años decidí formarme para desarrollarme profesionalmente en el área. Actualmente curso la Tecnicatura en Programación en UTN Avellaneda y busco adquirir experiencia en IT como programador, aportando responsabilidad, compromiso y ética profesional.
 
 </details>
 
